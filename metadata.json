@@ -1,0 +1,6 @@
+{
+  "name": "SIGAP",
+  "description": "Sistem Informasi Gawat dan Aspirasi Publik - Platform Layanan Publik Terpadu & Laporan Darurat",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
